@@ -1,0 +1,20 @@
+{
+  "name": "promo-engine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Promo film engine: renders a web page frame by frame into video (puppeteer + chrome-headless-shell + ffmpeg)",
+  "license": "MIT",
+  "scripts": {
+    "doctor": "node tools/capture.mjs doctor",
+    "still": "node tools/capture.mjs still",
+    "video": "node tools/capture.mjs video"
+  },
+  "dependencies": {
+    "puppeteer": "^25.12.0",
+    "yauzl": "^3.2.0"
+  },
+  "optionalDependencies": {
+    "ffmpeg-static": "^5.2.0"
+  }
+}
