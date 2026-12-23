@@ -1,0 +1,1092 @@
+{
+ "images": [
+  {
+   "file": "earth/8k_earth_daymap.jpg",
+   "title": "Solar System Scope texture: 8k Earth day map",
+   "license": "CC BY 4.0",
+   "author": "Solar System Scope (INOVE), based on NASA imagery",
+   "source": "https://www.solarsystemscope.com/textures/",
+   "year": "",
+   "size": [
+    8192,
+    4096
+   ],
+   "desc": "Equirectangular Earth day (Blue Marble style), 8192x4096."
+  },
+  {
+   "file": "earth/8k_earth_nightmap.jpg",
+   "title": "Solar System Scope texture: 8k Earth night map",
+   "license": "CC BY 4.0",
+   "author": "Solar System Scope (INOVE), based on NASA imagery",
+   "source": "https://www.solarsystemscope.com/textures/",
+   "year": "",
+   "size": [
+    8192,
+    4096
+   ],
+   "desc": "Equirectangular Earth at night (city lights), 8192x4096. NASA Black Marble/eoimages host was unreachable (403/timeout) from this machine."
+  },
+  {
+   "file": "logo/spacex_logo.svg",
+   "title": "File:SpaceX-Logo.svg",
+   "license": "Public domain",
+   "author": "SpaceX",
+   "source": "https://commons.wikimedia.org/wiki/File:SpaceX-Logo.svg",
+   "year": "2009",
+   "size": [
+    332,
+    41
+   ],
+   "desc": "SpaceX logo"
+  },
+  {
+   "file": "logo/spacex_logo_black.svg",
+   "title": "File:SpaceX logo black.svg",
+   "license": "Public domain",
+   "author": "SpaceX",
+   "source": "https://commons.wikimedia.org/wiki/File:SpaceX_logo_black.svg",
+   "year": "Unkn",
+   "size": [
+    512,
+    64
+   ],
+   "desc": "The logo of SpaceX – American spaceflight and AI company"
+  },
+  {
+   "file": "logo/spacex_x.svg",
+   "title": "File:SpaceX X logo.svg",
+   "license": "Public domain",
+   "author": "Space Exploration Technologies Corp.",
+   "source": "https://commons.wikimedia.org/wiki/File:SpaceX_X_logo.svg",
+   "year": "2026",
+   "size": [
+    240,
+    92
+   ],
+   "desc": "Buchstabenlogo X des Unternehmens SpaceX"
+  },
+  {
+   "file": "musk/m2000.jpg",
+   "title": "File:Elon Musk of Space X...and Tesla, and Paypal (16972358532).jpg",
+   "license": "CC BY 2.0",
+   "author": "Erik Charlton",
+   "source": "https://commons.wikimedia.org/wiki/File:Elon_Musk_of_Space_X...and_Tesla,_and_Paypal_(16972358532).jpg",
+   "year": "2000",
+   "size": [
+    660,
+    585
+   ],
+   "desc": "Elon stopped by XPRS to relax and checkout our humble, hobby level  flight operations in Black Rock, NV."
+  },
+  {
+   "file": "musk/m2006.jpg",
+   "title": "File:Elon Musk at MSC 2006.jpg",
+   "license": "CC BY 2.0",
+   "author": "FlyingSinger",
+   "source": "https://commons.wikimedia.org/wiki/File:Elon_Musk_at_MSC_2006.jpg",
+   "year": "2006",
+   "size": [
+    1843,
+    1445
+   ],
+   "desc": "Elon Musk of SpaceX gives details on Falcon 9 launch vehicle and Dragon manned spacecraft at Mars Society Conference 2006."
+  },
+  {
+   "file": "musk/m2008a.jpg",
+   "title": "File:Elon Musk (3017880307).jpg",
+   "license": "CC BY 2.0",
+   "author": "JD Lasica from Pleasanton, CA, US",
+   "source": "https://commons.wikimedia.org/wiki/File:Elon_Musk_(3017880307).jpg",
+   "year": "2008",
+   "size": [
+    2048,
+    1445
+   ],
+   "desc": "Elon Musk, the entreprenuerial wiz, co-founder of PayPal and Zip2 and founder of SpaceX and now Tesla Motors."
+  },
+  {
+   "file": "musk/m2008b.jpg",
+   "title": "File:OnInnovation Interview - Elon Musk (4334236917).jpg",
+   "license": "CC BY-SA 2.0",
+   "author": "OnInnovation",
+   "source": "https://commons.wikimedia.org/wiki/File:OnInnovation_Interview_-_Elon_Musk_(4334236917).jpg",
+   "year": "2008",
+   "size": [
+    4368,
+    2912
+   ],
+   "desc": "From the \"Collecting Innovation Today\" interview with innovator Elon Musk on June 26, 2008 at SpaceX, part of The Henry Ford's \"OnInnovation\" project that celebrates the contributions of today's innov"
+  },
+  {
+   "file": "musk/m2011.jpg",
+   "title": "File:Elon Musk 2011 Shankbone.JPG",
+   "license": "CC BY 3.0",
+   "author": "David Shankbone",
+   "source": "https://commons.wikimedia.org/wiki/File:Elon_Musk_2011_Shankbone.JPG",
+   "year": "2011",
+   "size": [
+    2528,
+    4075
+   ],
+   "desc": "Elon Musk at the panel Tribeca Talks: Revenge of the Electric Car, for the 2011 Tribeca Film Festival."
+  },
+  {
+   "file": "musk/m2012.jpg",
+   "title": "File:Elon musk nasa tv.jpg",
+   "license": "Public domain",
+   "author": "credit given to NASA/VOA",
+   "source": "https://commons.wikimedia.org/wiki/File:Elon_musk_nasa_tv.jpg",
+   "year": "2012",
+   "size": [
+    992,
+    604
+   ],
+   "desc": "Elon Musk (left), CEO and Chief Designer of SpaceX on NASA TV, May 25, 2012 (NASA) =[Cropped to remove the VOA bug at the bottom right, cloned to remove the NASA TV logo in the upper right"
+  },
+  {
+   "file": "musk/m2013.jpg",
+   "title": "File:Elon Musk - The Summit 2013.jpg",
+   "license": "CC BY 2.0",
+   "author": "Heisenberg Media",
+   "source": "https://commons.wikimedia.org/wiki/File:Elon_Musk_-_The_Summit_2013.jpg",
+   "year": "2013",
+   "size": [
+    1226,
+    1096
+   ],
+   "desc": "The Summit 2013 - Picture by Dan Taylor / Heisenberg Media"
+  },
+  {
+   "file": "musk/m2014.jpg",
+   "title": "File:Dragon V2 unveiling, Elon Musk (KSC-2014-2727).jpg",
+   "license": "Public domain",
+   "author": "NASA/Dimitri Gerondidakis",
+   "source": "https://commons.wikimedia.org/wiki/File:Dragon_V2_unveiling,_Elon_Musk_(KSC-2014-2727).jpg",
+   "year": "Take",
+   "size": [
+    2000,
+    3000
+   ],
+   "desc": "SpaceX CEO and founder Elon Musk unveils the Dragon V2 during a ceremony for the new spacecraft inside SpaceX headquarters in Hawthorne, Calif. The spacecraft is designed to carry people into Earth's "
+  },
+  {
+   "file": "musk/m2015.jpg",
+   "title": "File:Elon Musk 2015.jpg",
+   "license": "CC BY 2.0",
+   "author": "Steve Jurvetson",
+   "source": "https://commons.wikimedia.org/wiki/File:Elon_Musk_2015.jpg",
+   "year": "2015",
+   "size": [
+    1011,
+    1484
+   ],
+   "desc": "Musk at the 2015 Tesla Motors Annual Meeting"
+  },
+  {
+   "file": "musk/m2016.jpg",
+   "title": "File:Elon Musk at the SpaceX CRS-8 post-launch press conference (25711174644) (cropped).jpg",
+   "license": "Public domain",
+   "author": "Kim Shiflett",
+   "source": "https://commons.wikimedia.org/wiki/File:Elon_Musk_at_the_SpaceX_CRS-8_post-launch_press_conference_(25711174644)_(cropped).jpg",
+   "year": "2016",
+   "size": [
+    1259,
+    1678
+   ],
+   "desc": "In the Press Site auditorium of NASA's Kennedy Space Center in Florida, Elon Musk, SpaceX chief executive officer and lead designer, speaks to the media at a post-launch news conference following the "
+  },
+  {
+   "file": "musk/m2018.jpg",
+   "title": "File:Elon Musk Royal Society.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Duncan.Hull",
+   "source": "https://commons.wikimedia.org/wiki/File:Elon_Musk_Royal_Society.jpg",
+   "year": "2018",
+   "size": [
+    1666,
+    2500
+   ],
+   "desc": "Elon Musk is a technology entrepreneur, investor, and engineer."
+  },
+  {
+   "file": "musk/m2019.jpg",
+   "title": "File:Elon Musk (33377877458).jpg",
+   "license": "CC BY 2.0",
+   "author": "Daniel Oberhaus",
+   "source": "https://commons.wikimedia.org/wiki/File:Elon_Musk_(33377877458).jpg",
+   "year": "2019",
+   "size": [
+    4318,
+    2879
+   ],
+   "desc": "Elon Musk, CEO of SpaceX and Tesla\nFree to use under Creative Commons License with attribution to \"Daniel Oberhaus (2018)\""
+  },
+  {
+   "file": "musk/m2020a.jpg",
+   "title": "File:Elon Elated (49946530493).jpg",
+   "license": "CC BY 2.0",
+   "author": "Steve Jurvetson from Los Altos, USA",
+   "source": "https://commons.wikimedia.org/wiki/File:Elon_Elated_(49946530493).jpg",
+   "year": "Take",
+   "size": [
+    1747,
+    1612
+   ],
+   "desc": "Elon with SpaceX's Tim Hughes and the Space Force,  excited for the first launch of Commercial Crew for NASA.",
+   "note": "Demo-2 day 2020-05-30 with NASA officials beside him"
+  },
+  {
+   "file": "musk/m2022.jpg",
+   "title": "File:Happy Elon Musk (52005460639).jpg",
+   "license": "CC BY 2.0",
+   "author": "Steve Jurvetson from Los Altos, USA",
+   "source": "https://commons.wikimedia.org/wiki/File:Happy_Elon_Musk_(52005460639).jpg",
+   "year": "2022",
+   "size": [
+    3164,
+    2987
+   ],
+   "desc": "At TED today, discussing:\n- Making Twitter Open Source \n- With More Freedom of Speech\n- His obsession with truth\n- Humanoid Robot Armada\n- Manufacturing at Scale (growing battery production 1000x)\n\nFr"
+  },
+  {
+   "file": "musk/m2023.jpg",
+   "title": "File:Elon Musk in 2023 (cropped).jpg",
+   "license": "CC BY 2.0",
+   "author": "UK Government",
+   "source": "https://commons.wikimedia.org/wiki/File:Elon_Musk_in_2023_(cropped).jpg",
+   "year": "2023",
+   "size": [
+    2126,
+    2834
+   ],
+   "desc": "01/10/2023. London, United Kingdom. Elon Musk, owner of Twitter, speaks to delegates on day one of the UK AI Summit at Bletchley Park. Picture by Marcel Grabowski / UK Government/Identity. Photograph ",
+   "note": "CAVEAT: UK Government AI Safety Summit (Bletchley Park); lanyard \"AI SAFETY SUMMIT\" visible"
+  },
+  {
+   "file": "musk/m2024.jpg",
+   "title": "File:Elon Musk - March 28, 2024.jpg",
+   "license": "CC BY 4.0",
+   "author": "Wcamp9",
+   "source": "https://commons.wikimedia.org/wiki/File:Elon_Musk_-_March_28,_2024.jpg",
+   "year": "2024",
+   "size": [
+    3024,
+    4032
+   ],
+   "desc": "Elon Musk at a conference on March 28, 2024."
+  },
+  {
+   "file": "musk/m2024c.jpg",
+   "title": "File:Elon Musk - March 28, 2024 (cropped).jpg",
+   "license": "CC BY 4.0",
+   "author": "Wcamp9",
+   "source": "https://commons.wikimedia.org/wiki/File:Elon_Musk_-_March_28,_2024_(cropped).jpg",
+   "year": "2024",
+   "size": [
+    640,
+    867
+   ],
+   "desc": "Elon Musk at a conference, March 2024"
+  },
+  {
+   "file": "musk/m2026.jpg",
+   "title": "File:Elon onstage tonight (55284153690) (3x4 cropped).jpg",
+   "license": "CC BY 4.0",
+   "author": "Steve Jurvetson",
+   "source": "https://commons.wikimedia.org/wiki/File:Elon_onstage_tonight_(55284153690)_(3x4_cropped).jpg",
+   "year": "",
+   "size": [
+    1586,
+    2114
+   ],
+   "desc": "with Lars at the Fremont factory, for the fnal Model S and X deliveries"
+  },
+  {
+   "file": "rocket/crs7_failure_2015.jpg",
+   "title": "File:SpaceX CRS-7 launch failure.jpg",
+   "license": "Public domain",
+   "author": "NASA",
+   "source": "https://commons.wikimedia.org/wiki/File:SpaceX_CRS-7_launch_failure.jpg",
+   "year": "2015",
+   "size": [
+    1440,
+    1080
+   ],
+   "desc": "SpaceX rocket explodes two minutes, nineteen seconds after launch from Cape Canaveral Air Station, Florida"
+  },
+  {
+   "file": "rocket/demo2_launch_ingalls.jpg",
+   "title": "File:SpaceX Demo-2 Launch (NHQ202005300010).jpg",
+   "license": "Public domain",
+   "author": "Bill Ingalls",
+   "source": "https://commons.wikimedia.org/wiki/File:SpaceX_Demo-2_Launch_(NHQ202005300010).jpg",
+   "year": "2020",
+   "size": [
+    4126,
+    3712
+   ],
+   "desc": "A SpaceX Falcon 9 rocket carrying the company's Crew Dragon spacecraft is launched on NASA’s SpaceX Demo-2 mission to the International Space Station with NASA astronauts Robert Behnken and Douglas Hu"
+  },
+  {
+   "file": "rocket/demo2_launch_kowsky.jpg",
+   "title": "File:SpaceX Demo-2 Launch (NHQ202005300052).jpg",
+   "license": "Public domain",
+   "author": "Joel Kowsky",
+   "source": "https://commons.wikimedia.org/wiki/File:SpaceX_Demo-2_Launch_(NHQ202005300052).jpg",
+   "year": "2020",
+   "size": [
+    5896,
+    3746
+   ],
+   "desc": "A SpaceX Falcon 9 rocket carrying the company's Crew Dragon spacecraft is seen prior to launch on NASA’s SpaceX Demo-2 mission to the International Space Station with NASA astronauts Robert Behnken an"
+  },
+  {
+   "file": "rocket/demo2_rollout_2020.jpg",
+   "title": "File:SpaceX Demo-2 Rollout (NHQ202005210004).jpg",
+   "license": "Public domain",
+   "author": "Bill Ingalls",
+   "source": "https://commons.wikimedia.org/wiki/File:SpaceX_Demo-2_Rollout_(NHQ202005210004).jpg",
+   "year": "",
+   "size": [
+    8045,
+    4384
+   ],
+   "desc": "copied from Grok project (cropped)"
+  },
+  {
+   "file": "rocket/f1_2006_rocks.jpg",
+   "title": "File:SpaceX Rocks!!! (117363190).jpg",
+   "license": "CC BY 2.0",
+   "author": "Steve Jurvetson from Los Altos, USA",
+   "source": "https://commons.wikimedia.org/wiki/File:SpaceX_Rocks!!!_(117363190).jpg",
+   "year": "2006",
+   "size": [
+    2425,
+    1611
+   ],
+   "desc": "Elon Musk almost made history today\nThe Falcon 1 is a new orbital launch vehicle with modern materials (carbon fiber) and electronics (the Shuttle uses 1970s technology).  It has no fins, and dramatic",
+   "note": "photo of a monitor showing the 2006 Falcon 1 flight 1 launch webcast (Jurvetson)"
+  },
+  {
+   "file": "rocket/f1_flight3_2008.jpg",
+   "title": "File:SpaceX – Ad Astra! (2725865469).jpg",
+   "license": "CC BY 2.0",
+   "author": "Steve Jurvetson from Menlo Park, USA",
+   "source": "https://commons.wikimedia.org/wiki/File:SpaceX_%E2%80%93_Ad_Astra!_(2725865469).jpg",
+   "year": "2008",
+   "size": [
+    1067,
+    1067
+   ],
+   "desc": "The third orbital launch attempt, hopefully charmed,  for Elon Musk’s Falcon1 is scheduled for 8pm (technical issue discussion below).   Live webcast happening is <a href=\"http://www.spacex.com/webcas"
+  },
+  {
+   "file": "rocket/f1_flight4_launch.jpg",
+   "title": "File:Falcon 1 Flight 4 launch.jpg",
+   "license": "CC0",
+   "author": "SpaceX",
+   "source": "https://commons.wikimedia.org/wiki/File:Falcon_1_Flight_4_launch.jpg",
+   "year": "2008",
+   "size": [
+    3000,
+    2000
+   ],
+   "desc": "Falcon 1 launches from Omelek Island in the Kwajalein Atoll"
+  },
+  {
+   "file": "rocket/f1_prelaunch_2006.jpg",
+   "title": "File:Falcon 1 Prelaunch (67235805).jpg",
+   "license": "CC BY 2.0",
+   "author": "Steve Jurvetson from Los Altos, USA",
+   "source": "https://commons.wikimedia.org/wiki/File:Falcon_1_Prelaunch_(67235805).jpg",
+   "year": "Take",
+   "size": [
+    433,
+    650
+   ],
+   "desc": "T-10 minutes!     (update: <a href=\"https://www.flickr.com/photos/jurvetson/67240335/in/photostream\">this launch was scrubbed</a>)\nFrom the <a href=\"http://www.spacex.com\">SpaceX website</a>:\n\n“Althou"
+  },
+  {
+   "file": "rocket/f9_crs9_night_2016.jpg",
+   "title": "File:CRS-9 mission (28348649546).jpg",
+   "license": "CC0",
+   "author": "SpaceX",
+   "source": "https://commons.wikimedia.org/wiki/File:CRS-9_mission_(28348649546).jpg",
+   "year": "",
+   "size": [
+    3000,
+    2000
+   ],
+   "desc": "copied from Grok project"
+  },
+  {
+   "file": "rocket/f9_droneship_landing.jpg",
+   "title": "File:Falcon 9 first stage landing on Droneship.jpg",
+   "license": "CC0",
+   "author": "SpaceX",
+   "source": "https://commons.wikimedia.org/wiki/File:Falcon_9_first_stage_landing_on_Droneship.jpg",
+   "year": "",
+   "size": [
+    3000,
+    2000
+   ],
+   "desc": "copied from Grok project"
+  },
+  {
+   "file": "rocket/f9_lz1_booster_2015.jpg",
+   "title": "File:Falcon 9 first stage at LZ-1 (23827554109).jpg",
+   "license": "CC0",
+   "author": "SpaceX Photos",
+   "source": "https://commons.wikimedia.org/wiki/File:Falcon_9_first_stage_at_LZ-1_(23827554109).jpg",
+   "year": "2015",
+   "size": [
+    6000,
+    4000
+   ],
+   "desc": "First stage of a Falcon 9 Full Thrust rocket on Landing Zone 1 (LZ-1). The stage landed successfully after launching 11 Orbcomm OG-2 telecommunication satellites to Low Earth orbit."
+  },
+  {
+   "file": "rocket/f9_orbcomm2_landing_a.jpg",
+   "title": "File:ORBCOMM-2 First-Stage Landing (23604164970).jpg",
+   "license": "CC0",
+   "author": "SpaceX Photos",
+   "source": "https://commons.wikimedia.org/wiki/File:ORBCOMM-2_First-Stage_Landing_(23604164970).jpg",
+   "year": "2015",
+   "size": [
+    6641,
+    4430
+   ],
+   "desc": ""
+  },
+  {
+   "file": "rocket/f9_orbcomm2_landing_b.jpg",
+   "title": "File:ORBCOMM-2 First-Stage Landing (23271687254).jpg",
+   "license": "CC0",
+   "author": "SpaceX",
+   "source": "https://commons.wikimedia.org/wiki/File:ORBCOMM-2_First-Stage_Landing_(23271687254).jpg",
+   "year": "2015",
+   "size": [
+    3000,
+    2000
+   ],
+   "desc": "ORBCOMM-2 First-Stage Landing"
+  },
+  {
+   "file": "rocket/fh_demo_2018.jpg",
+   "title": "File:Falcon Heavy Demo Mission (40126461411).jpg",
+   "license": "CC0",
+   "author": "SpaceX",
+   "source": "https://commons.wikimedia.org/wiki/File:Falcon_Heavy_Demo_Mission_(40126461411).jpg",
+   "year": "",
+   "size": [
+    3000,
+    2000
+   ],
+   "desc": "copied from Grok project"
+  },
+  {
+   "file": "rocket/fh_demo_2018_b.jpg",
+   "title": "File:Falcon Heavy Demo Mission (40126461851).jpg",
+   "license": "CC0",
+   "author": "SpaceX",
+   "source": "https://commons.wikimedia.org/wiki/File:Falcon_Heavy_Demo_Mission_(40126461851).jpg",
+   "year": "",
+   "size": null,
+   "desc": "copied from Grok project"
+  },
+  {
+   "file": "rocket/fh_side_boosters_landing_2018.jpg",
+   "title": "File:Falcon Heavy Side Boosters landing on LZ1 and LZ2 - 2018 (25254688767).jpg",
+   "license": "CC0",
+   "author": "SpaceX",
+   "source": "https://commons.wikimedia.org/wiki/File:Falcon_Heavy_Side_Boosters_landing_on_LZ1_and_LZ2_-_2018_(25254688767).jpg",
+   "year": "",
+   "size": [
+    3000,
+    2000
+   ],
+   "desc": "copied from Grok project"
+  },
+  {
+   "file": "starlink/availability_map_2025.svg",
+   "title": "File:Starlink availability map by country as of June 2025.svg",
+   "license": "CC BY 4.0",
+   "author": "ArX",
+   "source": "https://commons.wikimedia.org/wiki/File:Starlink_availability_map_by_country_as_of_June_2025.svg",
+   "year": "19 D",
+   "size": [
+    2560,
+    1314
+   ],
+   "desc": "Map showing Starlink availability by country across the world in June 2025.",
+   "note": "editor-made map (not official); for facts use starlink.com"
+  },
+  {
+   "file": "starlink/dish_argentina.jpg",
+   "title": "File:Starlink user terminal in Capioví, Misiones Province, Argentina.jpg",
+   "license": "CC BY 4.0",
+   "author": "Horacio Cambeiro",
+   "source": "https://commons.wikimedia.org/wiki/File:Starlink_user_terminal_in_Capiov%C3%AD,_Misiones_Province,_Argentina.jpg",
+   "year": "2025",
+   "size": [
+    4032,
+    2268
+   ],
+   "desc": "Starlink user terminal in Capioví, Misiones Province, Argentina."
+  },
+  {
+   "file": "starlink/dish_bright_day.jpg",
+   "title": "File:A Bright New Day for Broadband — Starlink (51016637753).jpg",
+   "license": "CC BY 2.0",
+   "author": "Steve Jurvetson from Los Altos, USA",
+   "source": "https://commons.wikimedia.org/wiki/File:A_Bright_New_Day_for_Broadband_%E2%80%94_Starlink_(51016637753).jpg",
+   "year": "2021",
+   "size": [
+    3020,
+    3873
+   ],
+   "desc": "So excited that this showed up for my birthday weekend by the sea.  I regularly get >100 Mbps, and I tried it indoors, looking out a window (not recommended at all), and it was faster than my current "
+  },
+  {
+   "file": "starlink/dish_cruise_ship.jpg",
+   "title": "File:Starlink Dish 20250111 101122.jpg",
+   "license": "CC BY 4.0",
+   "author": "Ka23 13",
+   "source": "https://commons.wikimedia.org/wiki/File:Starlink_Dish_20250111_101122.jpg",
+   "year": "2025",
+   "size": [
+    4608,
+    2592
+   ],
+   "desc": "Starlink Dish UTA-222 on a cruise ship"
+  },
+  {
+   "file": "starlink/dish_truck.jpg",
+   "title": "File:Starlink Flat Panel Dish on Roof of Truck (53371298608).jpg",
+   "license": "CC BY 2.0",
+   "author": "Tony Webster",
+   "source": "https://commons.wikimedia.org/wiki/File:Starlink_Flat_Panel_Dish_on_Roof_of_Truck_(53371298608).jpg",
+   "year": "2023",
+   "size": [
+    5712,
+    4284
+   ],
+   "desc": "Starlink - overlanding truck"
+  },
+  {
+   "file": "starlink/dish_wisconsin.jpg",
+   "title": "File:Merrallan, Wisconsin Star Link.jpg",
+   "license": "CC0",
+   "author": "Wikideas1",
+   "source": "https://commons.wikimedia.org/wiki/File:Merrallan,_Wisconsin_Star_Link.jpg",
+   "year": "Take",
+   "size": [
+    4000,
+    2882
+   ],
+   "desc": "Merrallan, Wisconsin Star Link",
+   "note": "aerial view of a Starlink ground station (gateway) in Merrill/Merrallan, Wisconsin"
+  },
+  {
+   "file": "starlink/iss_aurora_constellation.jpg",
+   "title": "File:ISS-62 Earth's glow and Aurora australis with Starlink satellite constellation.jpg",
+   "license": "Public domain",
+   "author": "NASA",
+   "source": "https://commons.wikimedia.org/wiki/File:ISS-62_Earth%27s_glow_and_Aurora_australis_with_Starlink_satellite_constellation.jpg",
+   "year": "2020",
+   "size": [
+    5568,
+    3712
+   ],
+   "desc": "Earth as seen from the ISS. You can spot a Starlink satellite train in the background."
+  },
+  {
+   "file": "starlink/overpass_composite_2019.jpg",
+   "title": "File:Starlink Overpass Composite (47943839008).jpg",
+   "license": "CC BY 2.0",
+   "author": "Mike Lewinski from Tres Piedras, NM, United States",
+   "source": "https://commons.wikimedia.org/wiki/File:Starlink_Overpass_Composite_(47943839008).jpg",
+   "year": "2019",
+   "size": [
+    6000,
+    4000
+   ],
+   "desc": "Starlink Overpass Composite"
+  },
+  {
+   "file": "starlink/pleiades_noirlab.jpg",
+   "title": "File:Starlink in front of the Pleiades (noirlab2206c).jpg",
+   "license": "CC BY 4.0",
+   "author": "T. Hansen/IAU OAE/Creative Commons Attribution",
+   "source": "https://commons.wikimedia.org/wiki/File:Starlink_in_front_of_the_Pleiades_(noirlab2206c).jpg",
+   "year": "3 Fe",
+   "size": [
+    2400,
+    3601
+   ],
+   "desc": "This image of Venus and the Pleiades shows the tracks of Starlink satellites. The reflective surfaces of the satellites, coupled with the fact that they are orbiting around Earth, mean that astronomic"
+  },
+  {
+   "file": "starlink/skynet_formation.jpg",
+   "title": "File:Starlink Skynet in formation (50005215628).jpg",
+   "license": "CC BY 2.0",
+   "author": "Steve Jurvetson from Los Altos, USA",
+   "source": "https://commons.wikimedia.org/wiki/File:Starlink_Skynet_in_formation_(50005215628).jpg",
+   "year": "2020",
+   "size": [
+    1681,
+    1681
+   ],
+   "desc": "You can track all of the satellites in real time.  Just select \"All\" in the Launch pull-down menu at <a href=\"https://heavens-above.com/Starlink.aspx\" rel=\"noreferrer nofollow\">heavens-above.com/Starl"
+  },
+  {
+   "file": "starlink/stack_2019.jpg",
+   "title": "File:Starlink Mission (47926144123).jpg",
+   "license": "CC0",
+   "author": "Official SpaceX Photos",
+   "source": "https://commons.wikimedia.org/wiki/File:Starlink_Mission_(47926144123).jpg",
+   "year": "2019",
+   "size": [
+    960,
+    540
+   ],
+   "desc": "Starlink Mission",
+   "note": "original only 960x540"
+  },
+  {
+   "file": "starlink/starlink_10-50_launch.jpg",
+   "title": "File:Starlink 10-50 Launches from Cape Canaveral Space Force Station (9793559).jpg",
+   "license": "Public domain",
+   "author": "U.S. Space Force photo by Gwendolyn Kurzen",
+   "source": "https://commons.wikimedia.org/wiki/File:Starlink_10-50_Launches_from_Cape_Canaveral_Space_Force_Station_(9793559).jpg",
+   "year": "",
+   "size": [
+    8256,
+    5504
+   ],
+   "desc": "copied from Grok project"
+  },
+  {
+   "file": "starlink/train_mt_rainier.jpg",
+   "title": "File:NightSkyMtRainier.jpg",
+   "license": "CC0",
+   "author": "WhatWeGetFromThisAdventure",
+   "source": "https://commons.wikimedia.org/wiki/File:NightSkyMtRainier.jpg",
+   "year": "2023",
+   "size": [
+    944,
+    1254
+   ],
+   "desc": "Starlink in the night sky over Mt Rainier after sunset. View from a quite and dark parking lot in the National Park."
+  },
+  {
+   "file": "starlink/train_tuebingen.jpg",
+   "title": "File:Starlink über dem Rathaus in Tübingen.jpg",
+   "license": "CC0",
+   "author": "Dktue",
+   "source": "https://commons.wikimedia.org/wiki/File:Starlink_%C3%BCber_dem_Rathaus_in_T%C3%BCbingen.jpg",
+   "year": "2020",
+   "size": [
+    5387,
+    4078
+   ],
+   "desc": "Starlink über dem Rathaus in Tübingen"
+  },
+  {
+   "file": "starlink/weaving_web.jpg",
+   "title": "File:Weaving a Web in the Sky (50927545107).jpg",
+   "license": "CC BY 2.0",
+   "author": "Steve Jurvetson from Los Altos, USA",
+   "source": "https://commons.wikimedia.org/wiki/File:Weaving_a_Web_in_the_Sky_(50927545107).jpg",
+   "year": "2021",
+   "size": [
+    1685,
+    1675
+   ],
+   "desc": "You can track the 1000+ Starlink broadband sats streaming over yer head at <a href=\"https://heavens-above.com/Starlink.aspx\" rel=\"noreferrer nofollow\">Heavens Above</a>.\nThey start off like a train an"
+  },
+  {
+   "file": "starship/booster_full_stack_2023.jpg",
+   "title": "File:Space X booster Full Stack.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Jenny Hautmann",
+   "source": "https://commons.wikimedia.org/wiki/File:Space_X_booster_Full_Stack.jpg",
+   "year": "",
+   "size": [
+    6960,
+    4640
+   ],
+   "desc": "copied from Grok project"
+  },
+  {
+   "file": "starship/flight15_2026.jpg",
+   "title": "File:Starship Flight 15.jpg",
+   "license": "CC BY 4.0",
+   "author": "SpaceX",
+   "source": "https://commons.wikimedia.org/wiki/File:Starship_Flight_15.jpg",
+   "year": "2026",
+   "size": [
+    1365,
+    2048
+   ],
+   "desc": "The catch of Ship 42 on Starship Flight 15",
+   "note": "Commons desc: \"The catch of Ship 42 on Starship Flight 15\" (2026); portrait; facts fork should verify"
+  },
+  {
+   "file": "starship/ift1_launch.jpg",
+   "title": "File:StarshipLaunch.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Osunpokeh",
+   "source": "https://commons.wikimedia.org/wiki/File:StarshipLaunch.jpg",
+   "year": "Take",
+   "size": [
+    1000,
+    2000
+   ],
+   "desc": "Launch of SpaceX's Starship during its Integrated Flight Test from Boca Chica, Texas."
+  },
+  {
+   "file": "starship/ift5_booster_perch.jpg",
+   "title": "File:SpaceX Starship Booster Back at its Perch IFT-5.jpg",
+   "license": "CC BY 2.0",
+   "author": "Steve Jurvetson",
+   "source": "https://commons.wikimedia.org/wiki/File:SpaceX_Starship_Booster_Back_at_its_Perch_IFT-5.jpg",
+   "year": "2024",
+   "size": [
+    2921,
+    3099
+   ],
+   "desc": "SpaceX Starship booster after landing during IFT-5."
+  },
+  {
+   "file": "starship/ift5_booster_return.jpg",
+   "title": "File:Starship Booster Return on Final Approach (54063904149).jpg",
+   "license": "CC BY 2.0",
+   "author": "Steve Jurvetson",
+   "source": "https://commons.wikimedia.org/wiki/File:Starship_Booster_Return_on_Final_Approach_(54063904149).jpg",
+   "year": "2024",
+   "size": [
+    2648,
+    3684
+   ],
+   "desc": "The booster returning to the tower during Starship flight test 5."
+  },
+  {
+   "file": "starship/ift5_catch_b.jpg",
+   "title": "File:Starship 5 Booster Landing on Mechzilla.jpg",
+   "license": "CC BY 2.0",
+   "author": "Bech, Prospectprospekt, Steve Jurvetson from Los Altos, USA",
+   "source": "https://commons.wikimedia.org/wiki/File:Starship_5_Booster_Landing_on_Mechzilla.jpg",
+   "year": "2025",
+   "size": [
+    1931,
+    2481
+   ],
+   "desc": "The booster being caught during Starship flight test 5."
+  },
+  {
+   "file": "starship/ift5_catch_mechazilla.jpg",
+   "title": "File:Starship Booster Landing on Mechzilla (54064036815).jpg",
+   "license": "CC BY 2.0",
+   "author": "Steve Jurvetson from Los Altos, USA",
+   "source": "https://commons.wikimedia.org/wiki/File:Starship_Booster_Landing_on_Mechzilla_(54064036815).jpg",
+   "year": "2024",
+   "size": [
+    2974,
+    3335
+   ],
+   "desc": "The booster being caught during Starship flight test 5."
+  },
+  {
+   "file": "starship/ift5_ignition.jpg",
+   "title": "File:SpaceX Ignition (54063834163).jpg",
+   "license": "CC BY 2.0",
+   "author": "Steve Jurvetson from Los Altos, USA",
+   "source": "https://commons.wikimedia.org/wiki/File:SpaceX_Ignition_(54063834163).jpg",
+   "year": "2024",
+   "size": [
+    3648,
+    2631
+   ],
+   "desc": "Liftoff of Starship for its fifth integrated flight test."
+  },
+  {
+   "file": "starship/ift5_landing_burn.jpg",
+   "title": "File:SpaceX Starship landing burn IFT-5.jpg",
+   "license": "CC BY 2.0",
+   "author": "Steve Jurvetson",
+   "source": "https://commons.wikimedia.org/wiki/File:SpaceX_Starship_landing_burn_IFT-5.jpg",
+   "year": "2024",
+   "size": [
+    2416,
+    3433
+   ],
+   "desc": "SpaceX Starship booster during it's landing burn on the IFT-5."
+  },
+  {
+   "file": "starship/ift5_liftoff.jpg",
+   "title": "File:Liftoff of SpaceX IFT-5 (54064037095).jpg",
+   "license": "CC BY 2.0",
+   "author": "Steve Jurvetson from Los Altos, USA",
+   "source": "https://commons.wikimedia.org/wiki/File:Liftoff_of_SpaceX_IFT-5_(54064037095).jpg",
+   "year": "2024",
+   "size": [
+    3648,
+    4180
+   ],
+   "desc": "Liftoff of Starship for its fifth integrated flight test."
+  },
+  {
+   "file": "starship/ift5_return_sequence.jpg",
+   "title": "File:Starship5-booster-return-sequence.jpg",
+   "license": "CC BY 2.0",
+   "author": "Bech, BugWarp, Huntster, Prospectprospekt, Steve Jurvetson from Los Altos, USA",
+   "source": "https://commons.wikimedia.org/wiki/File:Starship5-booster-return-sequence.jpg",
+   "year": "2025",
+   "size": [
+    5570,
+    2481
+   ],
+   "desc": "Starship booster return sequence during 5th flight test"
+  },
+  {
+   "file": "starship/sn8_elon_wreckage.jpg",
+   "title": "File:Elon & The Starship (50710186528).jpg",
+   "license": "CC BY 2.0",
+   "author": "Steve Jurvetson from Los Altos, USA",
+   "source": "https://commons.wikimedia.org/wiki/File:Elon_%26_The_Starship_(50710186528).jpg",
+   "year": "2020",
+   "size": [
+    5471,
+    3525
+   ],
+   "desc": "Starship SN8 wreckage. A long contemplative gaze at the sun-splashed sculpture on the landing pad. Also Elon’s dog is present.",
+   "note": "Musk standing amid SN8 wreckage (Dec 2020)"
+  },
+  {
+   "file": "starship/sn8_flaming_lotus.jpg",
+   "title": "File:Flaming Lotus (50711007257).jpg",
+   "license": "CC BY 2.0",
+   "author": "Steve Jurvetson from Los Altos, USA",
+   "source": "https://commons.wikimedia.org/wiki/File:Flaming_Lotus_(50711007257).jpg",
+   "year": "2020",
+   "size": [
+    5242,
+    3648
+   ],
+   "desc": "the header tank of SpaceX SN8 reminds me of a Burning Man installation by the Flaming Lotus Girls (below)"
+  },
+  {
+   "file": "starship/sn8_impact_crater.jpg",
+   "title": "File:SpaceX SN8 impact crater (50710924121).jpg",
+   "license": "CC BY 2.0",
+   "author": "Steve Jurvetson from Los Altos, USA",
+   "source": "https://commons.wikimedia.org/wiki/File:SpaceX_SN8_impact_crater_(50710924121).jpg",
+   "year": "2020",
+   "size": [
+    5003,
+    3159
+   ],
+   "desc": "more of a divot.  No damage to the cement pad, not even a crack."
+  },
+  {
+   "file": "starship/sn8_launch_spi.jpg",
+   "title": "File:SpaceX Starship SN8 launch as viewed from South Padre Island.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Forest Katsch",
+   "source": "https://commons.wikimedia.org/wiki/File:SpaceX_Starship_SN8_launch_as_viewed_from_South_Padre_Island.jpg",
+   "year": "2020",
+   "size": [
+    4000,
+    2500
+   ],
+   "desc": "Launch of SpaceX's Starship SN8 prototype, as viewed from South Padre Island, Texas."
+  },
+  {
+   "file": "starship/sn8_remains.jpg",
+   "title": "File:Remains of the Day (50710186928).jpg",
+   "license": "CC BY 2.0",
+   "author": "Steve Jurvetson from Los Altos, USA",
+   "source": "https://commons.wikimedia.org/wiki/File:Remains_of_the_Day_(50710186928).jpg",
+   "year": "2020",
+   "size": [
+    5155,
+    3648
+   ],
+   "desc": "SpaceX SN8 wreckage the day after"
+  },
+  {
+   "file": "starship/sn8_wreckage_panorama.jpg",
+   "title": "File:Panorama of the SpaceX Starship SN8 Wreckage (50711007677).jpg",
+   "license": "CC BY 2.0",
+   "author": "Steve Jurvetson from Los Altos, USA",
+   "source": "https://commons.wikimedia.org/wiki/File:Panorama_of_the_SpaceX_Starship_SN8_Wreckage_(50711007677).jpg",
+   "year": "2020",
+   "size": [
+    10374,
+    3938
+   ],
+   "desc": "A success on so many fronts, but she came in a bit hot."
+  },
+  {
+   "file": "starship/sn9_elon_2020.jpg",
+   "title": "File:Elon & Starship SN9.jpg",
+   "license": "CC BY 2.0",
+   "author": "Steve Jurvetson",
+   "source": "https://commons.wikimedia.org/wiki/File:Elon_%26_Starship_SN9.jpg",
+   "year": "2020",
+   "size": [
+    3648,
+    5472
+   ],
+   "desc": "Elon Musk and SN9",
+   "note": "person (Musk per title \"Elon & Starship SN9\") photographing SN9, seen from behind"
+  },
+  {
+   "file": "starship/sn9_night.jpg",
+   "title": "File:Starship SN9 Night.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Jared Krahn",
+   "source": "https://commons.wikimedia.org/wiki/File:Starship_SN9_Night.jpg",
+   "year": "2021",
+   "size": [
+    3259,
+    4888
+   ],
+   "desc": "Starship SN9 illuminated at night as it awaits its test launch."
+  },
+  {
+   "file": "starship/sn9_sunset.jpg",
+   "title": "File:Starship SN9 Sunset.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Jared Krahn",
+   "source": "https://commons.wikimedia.org/wiki/File:Starship_SN9_Sunset.jpg",
+   "year": "2021",
+   "size": [
+    6000,
+    4000
+   ],
+   "desc": "The silhouette of Starship SN9 and the build site at sunset."
+  },
+  {
+   "file": "starship/starship_before_ift5.jpg",
+   "title": "File:SpaceX Starship before IFT-5.jpg",
+   "license": "CC BY 2.0",
+   "author": "Steve Jurvetson",
+   "source": "https://commons.wikimedia.org/wiki/File:SpaceX_Starship_before_IFT-5.jpg",
+   "year": "",
+   "size": [
+    3848,
+    2573
+   ],
+   "desc": "copied from Grok project (cropped)"
+  },
+  {
+   "file": "starship/starship_moonset.jpg",
+   "title": "File:Starship & Moonset.jpg",
+   "license": "CC BY-SA 2.0",
+   "author": "Hotel Pika",
+   "source": "https://commons.wikimedia.org/wiki/File:Starship_%26_Moonset.jpg",
+   "year": "2022",
+   "size": [
+    3072,
+    4080
+   ],
+   "desc": "The moon sets behind the most powerful rocket ever constructed that will one day take humanity back to the moon and on to Mars.\nSpecifically, this is SpaceX's Starship SN20 sitting on top of Super Hea"
+  },
+  {
+   "file": "starship/superheavy_static_2023.jpg",
+   "title": "File:SpaceX Starship Superheavy Testing February 2023 (cropped horizontal).jpg",
+   "license": "CC BY-SA 2.0",
+   "author": "Mobilus In Mobili",
+   "source": "https://commons.wikimedia.org/wiki/File:SpaceX_Starship_Superheavy_Testing_February_2023_(cropped_horizontal).jpg",
+   "year": "2023",
+   "size": [
+    1754,
+    1316
+   ],
+   "desc": "SpaceX Starship's Superheavy Booster, serial no. B7, being tested on the orbital launch pad at Starbase, Boca Chica, Texas in February 2023."
+  },
+  {
+   "file": "starship/tower_booster.jpg",
+   "title": "File:Tower and Booster.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Jenny Hautmann",
+   "source": "https://commons.wikimedia.org/wiki/File:Tower_and_Booster.jpg",
+   "year": "2023",
+   "size": [
+    4470,
+    6216
+   ],
+   "desc": "SpaceX Super Heavy Booster 7, the tank farm (Shells 4, 3, 2, 8, 7, and 6 visible), and launch tower at the Starbase Launch Site in Texas, March 13, 2023.Creator: Jenny Hautmann for Supercluster"
+  }
+ ],
+ "videos": [
+  {
+   "title": "File:003 Starlink satellites passing over the Swiss night sky as seen from Mürren Video by Giles Laurent.webm",
+   "license": "CC BY-SA 4.0",
+   "author": "Giles Laurent",
+   "size": [
+    3840,
+    2160
+   ],
+   "date": "2021-05-08",
+   "source": "https://commons.wikimedia.org/wiki/File:003_Starlink_satellites_passing_over_the_Swiss_night_sky_as_seen_from_M%C3%BCrren_Video_by_Giles_Laurent.webm",
+   "desc": "Timelapse of the Starlink satellites passing through the Swiss night sky over Tschuggen, seen from Mürren. The Starlink satellite constellation is use",
+   "note": "not downloaded"
+  },
+  {
+   "title": "File:SpaceX Falcon 9 Booster Lands After Orbcomm Launch.webm",
+   "license": "Public domain",
+   "author": "NASAKennedy",
+   "size": [
+    1280,
+    720
+   ],
+   "date": "2015-12-23",
+   "source": "https://commons.wikimedia.org/wiki/File:SpaceX_Falcon_9_Booster_Lands_After_Orbcomm_Launch.webm",
+   "desc": "SpaceX Falcon 9 Booster Lands After Orbcomm Launch.",
+   "note": "not downloaded"
+  },
+  {
+   "title": "File:SpaceX Starship IFT-1 NASA WB-57 Cam 0.webm",
+   "license": "Public domain",
+   "author": "NASA",
+   "size": [
+    1936,
+    1216
+   ],
+   "date": "2023-04-20",
+   "source": "https://commons.wikimedia.org/wiki/File:SpaceX_Starship_IFT-1_NASA_WB-57_Cam_0.webm",
+   "desc": "[RAW] SpaceX Starship IFT-1 NASA WB-57 Cam 0\nTLP Network via a NASA FOIA has acquired 2 of 5 videos recorded by NASA WB-57 during the Starship IFT-1 f",
+   "note": "not downloaded"
+  },
+  {
+   "title": "File:SpaceX Starship integrated flight test -5 - launch and catch - 13 October 2024.webm",
+   "license": "CC BY 3.0",
+   "author": "Anne Toal",
+   "size": [
+    1920,
+    1080
+   ],
+   "date": "2024-10-16",
+   "source": "https://commons.wikimedia.org/wiki/File:SpaceX_Starship_integrated_flight_test_-5_-_launch_and_catch_-_13_October_2024.webm",
+   "desc": "Starship launch and catch",
+   "note": "not downloaded"
+  },
+  {
+   "title": "File:Space X Starship Flight 5 Booster Landing.webm",
+   "license": "CC0",
+   "author": "TimBunning1",
+   "size": [
+    720,
+    960
+   ],
+   "date": "2024-10-13",
+   "source": "https://commons.wikimedia.org/wiki/File:Space_X_Starship_Flight_5_Booster_Landing.webm",
+   "desc": "Space X Starship Super Heavy Booster Landing Flight 5. Isla Blanca Park, South Padre, Texas",
+   "note": "not downloaded"
+  }
+ ],
+ "notes": "Downloaded from Wikimedia Commons (thumb 1920/3840) unless noted; earth textures from solarsystemscope.com. Licences as stated on each Commons file page."
+}

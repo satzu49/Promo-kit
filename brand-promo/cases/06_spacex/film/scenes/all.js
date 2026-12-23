@@ -1,0 +1,1 @@
+['s01_open', 's02_flash', 's03_found', 's04_f1', 's05_fails', 's06_chances', 's07_dip', 's08_fate', 's09_rise', 's_starlink', 's11_boom', 's12_0928', 's13_catch', 's14_slogan', 's15_end'].forEach((n) => document.write(`<script src="scenes/${n}.js"><\/script>`));

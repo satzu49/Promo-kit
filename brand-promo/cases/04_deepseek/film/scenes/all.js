@@ -1,0 +1,1 @@
+['s01_open', 's02_wordlock', 's03_04_brand', 's05_context', 's06_08_think_graph_wish', 's09_10_wall_nature', 's11_timeline', 's12_14_climax', 's15_end'].forEach((n) => document.write(`<script src="scenes/${n}.js"><\/script>`));

@@ -1,0 +1,44 @@
+{
+ "young_child_guardian_left.jpg": {
+  "cx": 55.1,
+  "cy": 45.4,
+  "fh": 55.0,
+  "note": "halftone school portrait (Guardian treatment), face fills frame"
+ },
+ "young_1989_bday.jpg": {
+  "cx": 45.2,
+  "cy": 30.7,
+  "fh": 17.0,
+  "note": "18th birthday 1989; crop off caption strip at bottom 6%"
+ },
+ "young_1992_queens.jpg": {
+  "cx": 78.9,
+  "cy": 29.7,
+  "fh": 6.3,
+  "note": "small face (right man, leather jacket) \u2014 needs big upscale"
+ },
+ "young_upenn_tatler.jpg": {
+  "cx": 48.2,
+  "cy": 34.0,
+  "fh": 18.8,
+  "note": "UPenn 1990s; faint circular watermark"
+ },
+ "young_2000_paypal_money.jpg": {
+  "cx": 75.0,
+  "cy": 45.0,
+  "fh": 26.0,
+  "note": "manual: Musk is the RIGHT man (detector picked Thiel)"
+ },
+ "young_2000_paypal_bi.jpg": {
+  "cx": 82.8,
+  "cy": 35.2,
+  "fh": 28.8,
+  "note": "Musk on right"
+ },
+ "young_1989_bday_c.jpg": {
+  "cx": 45.5,
+  "cy": 32.8,
+  "fh": 19.1,
+  "note": "auto-trimmed border+caption"
+ }
+}

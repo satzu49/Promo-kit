@@ -1,0 +1,12 @@
+{
+  "images": [
+    {
+      "file": "photos/example.jpg",
+      "title": "Original title",
+      "author": "Author name (CC BY / BY-SA authors must appear in the end credits)",
+      "license": "CC0 / Public domain / CC BY 2.0 / CC BY-SA 4.0 / not free — internal viewing only",
+      "source": "https://commons.wikimedia.org/wiki/File:...",
+      "year": "2008"
+    }
+  ]
+}
